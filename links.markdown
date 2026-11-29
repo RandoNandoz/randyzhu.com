@@ -18,5 +18,4 @@ Here are some wonderful people who I have the privilege of calling my friends :\
 
 # Interesting reads
 
-- [What Every Programmer Should Know About Memory (~1 hr)](https://people.freebsd.org/~lstewart/articles/cpumemory.pdf)
 - [The Compiler Alignment Chart (<1 min)](https://dummyco.de/content/images/2023/01/compiler-alignment.png)
