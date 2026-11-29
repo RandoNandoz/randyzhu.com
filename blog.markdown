@@ -10,5 +10,4 @@ author_profile: true
 classes: wide
 ---
 
-Here's where I mostly post about random tech stuff that has no existing documentation,
-things I find interesting, or personal finance.
+Random musings about anything really.

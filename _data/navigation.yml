@@ -3,8 +3,7 @@ main:
     url: "/blog"
   - title: "Projects"
     url: "/projects"
-  - title: "Resume"
-    url: "/assets/Randy_Zhu_resume.pdf"
-    target: _blank
+  - title: "Links"
+    url: /links
   - title: "CPSC 213"
     url: "/cpsc213"
