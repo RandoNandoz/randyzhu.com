@@ -1,8 +1,10 @@
 # writing 
 
 - terrible cpsc 411 llvm backend
-- messed up password reset for an AMP
+- 411 compiler debugging
 - new chinese 56 core xeon server
+- vancouver pho tier list
+- seattle grocery store tier list
 
 # website changes
 
