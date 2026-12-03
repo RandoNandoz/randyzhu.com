@@ -1,13 +1,11 @@
 ---
-layout: collection 
-header:
-    image: "/assets/glacier-vistas-fullsize.avif"
-permalink: /cpsc213
-author_profile: true
+layout: page
+title: cpsc 213
+permalink: /cpsc213/
+description: Slides from my time TAing Introduction to Computer Systems.
+nav: true
+nav_order: 5
 ---
-
-# Slides for CPSC 213
-
 You can find my slides for CPSC 213 2025W2 below.
 
 - Lab 1 --- Intro Lab: [pdf](/cpsc213/L1.pdf){:target="_blank"}

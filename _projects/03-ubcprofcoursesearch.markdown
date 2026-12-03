@@ -1,10 +1,10 @@
 ---
 title: UBC Professor Search Tool
-layout: single
+layout: page
 permalink: /projects/profsearch
-collection: projects
-header:
-    teaser: /assets/books.avif
+img: assets/books.avif
+description: Look up which courses UBC faculty have historically taught.
+importance: 3
 ---
 
 This tool allows UBC students to look up courses that faculty have historically taught to give

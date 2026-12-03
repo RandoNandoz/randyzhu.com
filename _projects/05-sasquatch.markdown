@@ -1,10 +1,10 @@
 ---
 title: Sasquatch 
-layout: single
+layout: page
 permalink: /projects/sasquatch
-collection: projects
-header:
-    teaser: /assets/sasquatch.avif
+img: assets/sasquatch.avif
+description: Scans spray walls to generate climbing routes on your phone.
+importance: 5
 ---
 
 Sasquatch helps rock climbers increase training variety without the manual effort of route setting. The app scans spray walls and other high-density training walls to generate climbs digitally, which are then presented to users via a phone overlay.

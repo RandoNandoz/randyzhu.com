@@ -1,11 +1,10 @@
 ---
 title: ExploTest
-layout: single
-excerpt: ExploTest is a dynamic unit test generated aimed to create high quality unit tests from easy to conduct, but expensive integration tests.
+layout: page
 permalink: /projects/explotest
-collection: projects
-header:
-    teaser: /assets/Testing_Pyramid.avif
+img: assets/Testing_Pyramid.avif
+description: Dynamic unit test generation from expensive integration tests.
+importance: 1
 ---
 
 ExploTest is a dynamic unit test generated aimed to create high quality unit tests from easy to conduct, but expensive integration tests.

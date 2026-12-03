@@ -1,16 +1,25 @@
 ---
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
+layout: about
+title: about
+permalink: /
+subtitle: Computer Science @ <a href="https://www.cs.ubc.ca/">UBC</a> · Vancouver, BC
 
-layout: single 
-header:
-    image: "/assets/glacier-vistas-fullsize.avif"
-    
-author_profile: true
+profile:
+  align: right
+  image: birdpicture.avif
+  image_circular: true
+
+selected_papers: false
+social: true
+
+announcements:
+  enabled: false
+
+latest_posts:
+  enabled: true
+  scrollable: true
+  limit: 3
 ---
-
-## Greetings!
-
 Hello, I am Randy Zhu, a student studying computer science at the University of British Columbia.
 
 I've been captivated by computers since I can remember, but these days,

@@ -1,9 +1,0 @@
-main:
-  - title: "Blog"
-    url: "/blog"
-  - title: "Projects"
-    url: "/projects"
-  - title: "Links"
-    url: /links
-  - title: "CPSC 213"
-    url: "/cpsc213"

@@ -1,10 +1,10 @@
 ---
 title: Collidy Road
-layout: single
+layout: page
 permalink: /projects/collidyroad
-collection: projects
-header:
-    teaser: /assets/collidyroad.avif
+img: assets/collidyroad.avif
+description: Top 10% finisher in the 2023 GMTK game jam. Somewhat violent!
+importance: 2
 ---
 
 Collidy Road is a top 10% finisher in the 2023 Game Makers Toolkit game jam. Beware, the game is
