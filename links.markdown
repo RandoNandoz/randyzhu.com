@@ -11,7 +11,7 @@ author_profile: false
 Here are some wonderful people who I have the privilege of calling my friends :\) Please contact me if you'd like to be added! 
 
 - Kevin Liu - [`wevie.dev`](https://wevie.dev/)
-- Irene Berezin - [`irenebrezin.com`](https://ireneberezin.com/)
+- Irene Berezin - [`ireneberezin.com`](https://ireneberezin.com/)
 - Youssef Saleh - [`youssefsaleh.com`](https://youssefsaleh.com/)
 - Anahita Golshani - [`golshani.ca`](https://golshani.ca/)
 - Simon Willard - [`hathoutwillard.github.io`](https://hathoutwillard.github.io/)
