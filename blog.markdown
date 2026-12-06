@@ -9,5 +9,3 @@ permalink: /blog
 author_profile: true
 classes: wide
 ---
-
-Random musings about anything really.
