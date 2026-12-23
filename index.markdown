@@ -3,13 +3,13 @@
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 
 layout: single 
+title: "Randy Zhu"
+excerpt: "Randy Zhu is a computer science student at UBC and a software engineering intern at Nexthop, interested in systems software, compilers, networking, and developer tooling."
 header:
     image: "/assets/glacier-vistas-fullsize.avif"
     
 author_profile: true
 ---
-# Welcome!
-
 I am Randy Zhu, a student studying computer science at the University of British Columbia. I finish my degree in May 2028.
 
 I've been captivated by computers since I can remember, but these days,
@@ -37,7 +37,7 @@ Fun fact: I have core samples of pyrite from Peru, and a [**literal lump of coal
 When I'm in school, I am a teaching assistant (TA), and a decent one according to the department; in May 2026 I was awarded the Undergraduate Teaching Assistant Award for excellence in teaching.
 
 This coming term (January 2027), I will be TAing UBC's compilers course (CPSC 411).
-Previously, I TA'd two courses: [Introduction to Computer Systems (CPSC 213)](/cpsc213/),
+Previously, I TA'd two courses: [Introduction to Computer Systems (CPSC 213)](/cpsc213),
 and Introduction to Software Engineering (CPSC 210).
 
 I have also done undergraduate research! I did a summer internship in the [Software Practices Lab](https://spl.cs.ubc.ca/), where I worked with Dr. Caroline Lemieux and [Kevin Liu](https://wevie.dev)

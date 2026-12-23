@@ -1,5 +1,6 @@
 ---
 title: InsightUBC
+excerpt: "InsightUBC is a UBC campus explorer built for CPSC 310: scraped room data, a custom query language and interpreter, an Express.js API, and a React frontend."
 layout: single
 permalink: /projects/insightubc
 collection: projects

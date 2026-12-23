@@ -1,12 +1,12 @@
 ---
 layout: collection 
+title: "CPSC 213 Lab Slides"
+excerpt: "Lab slides for UBC CPSC 213 (Introduction to Computer Systems), 2025W2: static and dynamic arrays, structs, memory management, reference counting, control flow, and higher-order functions in C."
 header:
     image: "/assets/glacier-vistas-fullsize.avif"
 permalink: /cpsc213
 author_profile: true
 ---
-
-# Slides for CPSC 213
 
 You can find my slides for CPSC 213 2025W2 below.
 

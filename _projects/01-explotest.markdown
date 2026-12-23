@@ -41,5 +41,5 @@ Our work can be found here, at: [github.com/kliu04/explotest](https://github.com
 
 You can also find our research poster for this summer below:
 
-# Research Poster
+## Research Poster
 <object data="{{ site.url }}{{ site.baseurl }}/assets/explotest-research-poster.pdf" width="2000" height="2000" type="application/pdf"></object>

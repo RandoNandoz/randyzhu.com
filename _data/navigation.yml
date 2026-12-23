@@ -2,7 +2,7 @@ main:
   - title: "Blog"
     url: "/blog"
   - title: "Projects"
-    url: "/projects"
+    url: "/projects/"
   - title: "Links"
     url: /links
   - title: "CPSC 213"

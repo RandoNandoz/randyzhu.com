@@ -2,6 +2,7 @@
 layout: single
 title: "How IPv4 exhaustion ruined my childhood: a response to a job application"
 date: 2026-02-10 00:00:00 -0800
+excerpt: "How CG-NAT and IPv4 exhaustion kept me from hosting a Minecraft server as a kid, and how I worked around it with Hamachi, an Azure VM, and OpenVPN."
 ---
 
 **This was in response to a job application with the prompt:**

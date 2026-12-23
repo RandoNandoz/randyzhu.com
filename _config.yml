@@ -22,7 +22,8 @@ markdown: kramdown
 title: Randy Zhu 
 email: randy@randyzhu.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Randy Zhu
+  Randy Zhu is a computer science student at UBC in Vancouver, working on systems
+  software, compilers, networking, and developer tooling.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://randyzhu.com" # the base hostname & protocol for your site, e.g. http://example.com
 github_username: RandoNandoz
@@ -58,6 +59,7 @@ defaults:
       path: ""
       type: posts
     values:
+      permalink: /:year/:month/:day/:title
       layout: single
       author_profile: true
       read_time: true
@@ -96,6 +98,7 @@ collections:
 
 social:
   type: Person
+  name: "Randy Zhu"
   links:
     - "https://instagram.com/randyyyyzhu"
     - "https://www.linkedin.com/in/rzhu08"
