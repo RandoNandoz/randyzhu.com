@@ -40,16 +40,6 @@ author:
   avatar: "/assets/birdpicture.avif"
   bio: "Computer Science Student at UBC"
   location: Vancouver, BC
-  links:
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/RandoNandoz"
-    - label: "LinkedIn"
-      icon: "fab fa-fw fa-linkedin"
-      url: "https://linkedin.com/in/rzhu08"
-    - label: "Instagram"
-      icon: "fab fa-fw fa-instagram"
-      url: "https://www.instagram.com/randyyyyzhu/"
 
 timezone: America/Vancouver
 
