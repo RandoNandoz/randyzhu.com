@@ -1,17 +1,17 @@
 ---
 title: ExploTest
 layout: single
-excerpt: ExploTest is a dynamic unit test generated aimed to create high quality unit tests from easy to conduct, but expensive integration tests.
+excerpt: ExploTest is a dynamic unit test generator aimed to create high quality unit tests from easy to conduct, but expensive integration tests.
 permalink: /projects/explotest
 collection: projects
 header:
     teaser: /assets/Testing_Pyramid.avif
 ---
 
-ExploTest is a dynamic unit test generated aimed to create high quality unit tests from easy to conduct, but expensive integration tests.
+ExploTest is a dynamic unit test generator aimed to create high quality unit tests from easy to conduct, but expensive integration tests.
 
-I got interested in ExploTest while `curl`ing an API end point that I was designing, rather than
-writing a unit test, as a sloppy, new developer I was. I ended up contacting Dr. Lemieux, my current thesis supervisor to work on it along with one of my friends, and was awarded the NSERC USRA to work on it for the
+I got interested in ExploTest while `curl`ing an API endpoint that I was designing, rather than
+writing a unit test, as the sloppy new developer I was. I ended up contacting Dr. Lemieux, my current thesis supervisor to work on it along with one of my friends, and was awarded the NSERC USRA to work on it for the
 summer of 2025.
 
 When programs are executed, procedures are called, a typical flow of procedure calls looks like:
@@ -25,10 +25,10 @@ This technique is called ["Unit Test Carving", first discovered by David Saff in
 In our example, if the integration test exercised `main`, `f`, and `g`, then we'd be able to produce unit tests
 for all of these functions. This would, in theory, produce a regression testing suite for the codebase.
 
-Saving the arguments to `f` and `g` are nontrivial in non-research programs, due to external state, 
+Saving the arguments to `f` and `g` is nontrivial in non-research programs, due to external state, 
 unserializable objects, and various other complications.
 
-Typically, serialization is done, but serialization suffers from poor support for program evolution (e.g., when a class changes, de-serializing an older version of it leads to unexpected/incorrect state, or an error)
+Typically, serialization is done, but serialization suffers from poor support for program evolution (e.g., when a class changes, de-serializing an older version of it leads to unexpected/incorrect state, or an error).
 
 Therefore, in the summer of 2025, we worked on expanding the universe of arguments that could be saved,
 by exploring techniques such as:
@@ -37,7 +37,7 @@ by exploring techniques such as:
  - LLM-guided mock generation to improve the quality of unit tests
  - Automated unit test oracle generation.
 
-Our work can be found here, at: [github.com/kliu04/explotest](https://github.com/kliu04/explotest). My undergraduate thesis was on 
+Our work can be found here, at: [github.com/kliu04/explotest](https://github.com/kliu04/explotest). My [undergraduate thesis](/assets/thesis.pdf) was an empirical evaluation of the style of unit test generation that ExploTest uses.
 
 You can also find our research poster for this summer below:
 

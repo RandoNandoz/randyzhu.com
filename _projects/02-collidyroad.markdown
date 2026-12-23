@@ -7,7 +7,7 @@ header:
     teaser: /assets/collidyroad.avif
 ---
 
-Collidy Road is a top 10% finisher in the 2023 Game Makers Toolkit game jam. Beware, the game is
+Collidy Road is a top 10% finisher in the 2023 Game Maker's Toolkit game jam. Beware, the game is
 somewhat violent!
 
 It reverses the roles of Crossy Road, a hit mobile game where the player, a chicken,
